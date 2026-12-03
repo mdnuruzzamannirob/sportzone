@@ -29,22 +29,22 @@
     "ui:showcase": "node node_modules/vite/bin/vite.js --config tests/e2e/vite.config.mts"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@biomejs/biome": "2.6.4",
-    "@playwright/test": "1.64.1",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "26.6.6",
-    "@types/react": "19.3.0",
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "mongodb-memory-server-core": "11.3.0",
-    "mongoose": "9.11.4",
+    "@vitejs/plugin-react": "6.3.0",
+    "mongodb-memory-server-core": "11.4.0",
+    "mongoose": "9.13.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router": "8.5.1",
+    "react-router": "8.5.3",
     "typescript": "7.0.2",
     "typescript-legacy": "npm:typescript@6.0.3",
-    "vite": "8.3.5",
-    "vitest": "5.0.5"
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
   }
 }
